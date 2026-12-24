@@ -55,11 +55,11 @@ Take the wheel yourself, or set it to Auto and the scrubber cleans the store, wi
 
 ## About the game
 
-Million Mop gives you a floor scrubber in a supermarket covered in a million spots of dirt. Drive it with the keyboard or a finger on your phone and the tiles shine where you pass. Get the counter to zero and hold it there until the countdown runs out to win the round, then the floor gets dirty again.
+Million Mop puts a mop in your hands in a supermarket covered in a million spots of dirt. Move with the keyboard or a finger on your phone and the tiles shine where you pass. Get the counter to zero and hold it there until the countdown runs out to win the round, then the floor gets dirty again.
 
-### Bigger machines as you go
+### From a hand tool to a machine
 
-A mop robot to start, then a floor scrubber, a ride-on scrubber and a whole cleaning station on wheels. Work down the aisles, around the shelves and the fruit stands.
+You start with a wide mop in your hands, in first person. At 25% you unlock the spin mop, at 50% a ride-on scrubber, and at 75% a whole cleaning station on wheels. The row at the bottom shows which one is next and fills up as you get close. Work down the aisles, around the shelves and the fruit stands.
 
 ### Your chat picks a side
 
@@ -91,7 +91,7 @@ English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turki
 <details>
 <summary><strong>How do I play Million Mop?</strong></summary>
 
-Drive the scrubber with WASD or the arrow keys in the dashboard preview, or drag on the game on a phone. Hold right click to turn the camera, or use two fingers. Prefer to talk to chat? Set it to Auto and it plays itself.
+Move with WASD or the arrow keys in the dashboard preview, or drag on the game on a phone. Hold right click to turn the camera, or use two fingers. Prefer to talk to chat? Set it to Auto and it plays itself.
 
 </details>
 
